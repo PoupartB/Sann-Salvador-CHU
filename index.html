@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Échelle DESS</title>
+
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 20px; }
+    h1 { margin-bottom: 4px; }
+    .desc { color: #444; margin-bottom: 16px; }
+    .item { border: 1px solid #ddd; padding: 10px; margin-bottom: 10px; }
+    .option { display: block; margin-left: 10px; }
+    .scorebox { position: sticky; top: 0; background: #f5f5f5; padding: 10px; margin-bottom: 16px; border: 1px solid #ccc; }
+  </style>
+</head>
+
+<body>
+
+  <h1 id="scaleName"></h1>
+  <div class="desc" id="scaleDesc"></div>
+
+  <div class="scorebox">
+    <strong>Score total :</strong>
+    <span id="totalScore">0</span><br>
+    <em id="scoreHint"></em>
+  </div>
+
+  <div id="scaleForm"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
